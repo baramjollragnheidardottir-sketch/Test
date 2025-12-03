@@ -3,3 +3,8 @@ body {
     max-width: 1000px;
     margin: auto;
 }
+
+p {
+    font-size: 22px;
+    color: #d6580a; 
+}
